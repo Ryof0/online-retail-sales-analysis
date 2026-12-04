@@ -30,3 +30,15 @@ The project uses the Online Retail dataset, which contains transactional records
 
 ## Project Status
 Completed as part of a practical data analytics project.
+
+---
+
+## Dashboard Preview
+
+### Excel Dashboard
+
+![Excel Dashboard](Excel/excel-dashboard.png)
+
+### Power BI Dashboard
+
+![Power BI Dashboard](PowerBI/powerbi-dashboard.png)
